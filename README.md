@@ -12,7 +12,7 @@ PhD candidate in quantum machine learning at the German Aerospace Center (DLR) a
 
 - [Variational Quantum Principal Component Analysis for Hilbert Space Gaussian Process Regression](https://iopscience.iop.org/article/10.1088/2632-2153/aeb504/meta). *Machine Learning: Science and Technology*, 2026 (accepted)
 - [PPO-QGP: Automated Quantum Kernel Design for Gaussian Process Regression](https://indico.nithecs.ac.za/event/12/contributions/452/attachments/330/366/qtml_2026_extended_abstract.pdf). Poster, QTML 2026
-- [A Hybrid Quantum Solver for Gaussian Process Regression](https://arxiv.org/abs/2510.15486). arXiv, 2025 (under revision at *Machine Learning: Science and Technology*)
+- [A Hybrid Quantum Solver for Gaussian Process Regression](https://arxiv.org/abs/2510.15486). *Machine Learning: Science and Technology*, 2026 (accepted). Preprint: arXiv:2510.15486
 
 ## Tools
 
