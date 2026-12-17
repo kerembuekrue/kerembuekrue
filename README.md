@@ -10,8 +10,8 @@ PhD candidate in quantum machine learning at the German Aerospace Center (DLR) a
 
 ## Publications
 
-- [Variational Quantum Principal Component Analysis for Hilbert Space Gaussian Process Regression](https://iopscience.iop.org/article/10.1088/2632-2153/aeb504/meta). *Machine Learning: Science and Technology*, 2026 (accepted)
-- [PPO-QGP: Automated Quantum Kernel Design for Gaussian Process Regression](https://indico.nithecs.ac.za/event/12/contributions/452/attachments/330/366/qtml_2026_extended_abstract.pdf). Poster, QTML 2026
+- [Variational Quantum Principal Component Analysis for Hilbert Space Gaussian Process Regression](https://doi.org/10.1088/2632-2153/aeb504). *Machine Learning: Science and Technology* 7, 065008, 2026
+- [PPO-QGP: Automated Quantum Kernel Design for Gaussian Process Regression](https://indico.nithecs.ac.za/event/12/contributions/452/attachments/330/366/qtml_2026_extended_abstract.pdf). Poster presented at QTML 2026
 - [A Hybrid Quantum Solver for Gaussian Process Regression](https://arxiv.org/abs/2510.15486). *Machine Learning: Science and Technology*, 2026 (accepted). Preprint: arXiv:2510.15486
 
 ## Tools
@@ -20,4 +20,4 @@ Python, PyTorch, GPyTorch, PennyLane, LS-DYNA
 
 ## Links
 
-[Website](https://kerembuekrue.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=WTsyUfcAAAAJ) · [LinkedIn](https://www.linkedin.com/in/kerembkr/) · [Email](mailto:kerembuekrue@gmail.com)
+[Website](https://kerembuekrue.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=WTsyUfcAAAAJ) · [ORCID](https://orcid.org/0009-0001-1800-1998) · [LinkedIn](https://www.linkedin.com/in/kerembuekrue/) · [Email](mailto:kerembuekrue@gmail.com)
