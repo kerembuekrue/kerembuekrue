@@ -1,22 +1,23 @@
-# Welcome!
+# Kerem Bükrü
 
-## About Me
-I'm Kerem, a PhD student at the German Aerospace Center (DLR), specializing in the field of Quantum Machine Learning. My research focuses on the intersection of quantum computing and machine learning, exploring topics such as Gaussian Processes, Variational Quantum Circuits, Quantum Neural Networks, and Optimization techniques.
+PhD candidate in quantum machine learning at the German Aerospace Center (DLR) and the University of Stuttgart, and a DLR Quantum Fellow. I work on Gaussian processes and variational quantum algorithms, applied to surrogate models for automotive crashworthiness.
 
-## Research Interests
+## Research
 
-- Deep Learning 
-- Bayesian Learning
-- Quantum Machine Learning
-- Variational Quantum Circuits
+- **Quantum linear algebra for Gaussian processes:** variational quantum linear solvers and variational quantum PCA
+- **Quantum kernels:** automated circuit design with reinforcement learning
+- **Metamodels for crashworthiness:** surrogate models for finite element crash simulations
 
-## Software
-- Quantum:              PennyLane
-- Standard:             NumPy, Pandas, Matpotlib, scikit, scipy
-- Gaussian Processes:   GPyTorch, Pyro 
-- Neural Networks:      PyTorch, Tensorflow
-  
-## Contact
-Feel free to reach out to me if you have any questions, suggestions, or collaboration opportunities:
+## Publications
 
-- LinkedIn: https://www.linkedin.com/in/kerembkr/
+- [Variational Quantum Principal Component Analysis for Hilbert Space Gaussian Process Regression](https://iopscience.iop.org/article/10.1088/2632-2153/aeb504/meta). *Machine Learning: Science and Technology*, 2026 (accepted)
+- [PPO-QGP: Automated Quantum Kernel Design for Gaussian Process Regression](https://indico.nithecs.ac.za/event/12/contributions/452/attachments/330/366/qtml_2026_extended_abstract.pdf). Poster, QTML 2026
+- [A Hybrid Quantum Solver for Gaussian Process Regression](https://arxiv.org/abs/2510.15486). arXiv, 2025 (under revision at *Machine Learning: Science and Technology*)
+
+## Tools
+
+Python, PyTorch, GPyTorch, PennyLane, LS-DYNA
+
+## Links
+
+[Website](https://kerembuekrue.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=WTsyUfcAAAAJ) · [LinkedIn](https://www.linkedin.com/in/kerembkr/) · [Email](mailto:kerembuekrue@gmail.com)
